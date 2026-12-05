@@ -30,7 +30,9 @@ Providing the flexibility to reversion the API or UPDATE version slots as featur
 - 🐞 Backwards-compatible bug fixes
 - 📦 Minor packaging changes
 
-## [Unreleased (minor)]
+## [Unreleased]
+
+## [39.5.0] - 2026-12-05
 
 - 🌱 Upgraded ExifTool to version [13.65](https://exiftool.org/history.html#v13.65).
 
@@ -2410,6 +2412,7 @@ an incomplete state and subsequently unpublished)
 
 🌱✨ Initial Release. Packages ExifTool v10.31.
 
+[39.5.0]: https://github.com/photostructure/exiftool-vendored.js/releases/tag/39.5.0
 [39.4.0]: https://github.com/photostructure/exiftool-vendored.js/releases/tag/39.4.0
 [39.3.0]: https://github.com/photostructure/exiftool-vendored.js/releases/tag/39.3.0
 [39.2.0]: https://github.com/photostructure/exiftool-vendored.js/releases/tag/39.2.0
