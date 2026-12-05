@@ -30,7 +30,13 @@ Providing the flexibility to reversion the API or UPDATE version slots as featur
 - 🐞 Backwards-compatible bug fixes
 - 📦 Minor packaging changes
 
-## [Unreleased]
+## [Unreleased (minor)]
+
+- 🌱 Upgraded ExifTool to version [13.65](https://exiftool.org/history.html#v13.65).
+
+- 📦 Rebuilt `Tags` and `GeneratedGroupedTags`. `MakerNotesTags` gains 9 fields: `CFALayout`, `CMP1Version`, `EncodingType`, `ImageDimensions`, `NumPlanes`, `StoredBitDepth`, `TileHeight`, `TileWidth`, and `WaveletLevels`. No fields were removed or retyped.
+
+- 📦 Updated development dependencies.
 
 ## [39.4.0] - 2026-11-16
 
