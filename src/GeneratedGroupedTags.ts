@@ -77,7 +77,7 @@ export interface APP1GroupedTags {
 
   /**
    * @frequency 🧊 ☆☆☆☆ (0%)
-   * @example "(Binary data 275008 bytes, use -b option to extract)"
+   * @example "(Binary data 1011393 bytes, use -b option to extract)"
    */
   "APP1:EmbeddedImage"?: BinaryField | string;
 
@@ -2299,7 +2299,7 @@ export interface EXIFGroupedTags {
 
   /**
    * @frequency 🔥 ☆☆☆☆ (2%)
-   * @example "(Binary data 0 bytes, use -b option to extract)"
+   * @example "(Binary data 4 bytes, use -b option to extract)"
    */
   "EXIF:DeviceSettingDescription"?: BinaryField | string;
 
@@ -2802,7 +2802,7 @@ export interface EXIFGroupedTags {
 
   /**
    * @frequency 🔥 ☆☆☆☆ (1%)
-   * @example "(Binary data 453632 bytes, use -b option to extract)"
+   * @example "(Binary data 571392 bytes, use -b option to extract)"
    * @remarks Embedded JPEG preview extracted from RAW files. Binary data type.
    * Access via BinaryField to get raw bytes or base64 encoding.
    * @see https://exiftool.org/TagNames/EXIF.html
@@ -2877,7 +2877,7 @@ export interface EXIFGroupedTags {
 
   /**
    * @frequency 🧊 ☆☆☆☆ (0%)
-   * @example "(Binary data 5438 bytes, use -b option to extract)"
+   * @example "(Binary data 22629 bytes, use -b option to extract)"
    */
   "EXIF:LinearizationTable"?: BinaryField | string;
 
@@ -3037,7 +3037,7 @@ export interface EXIFGroupedTags {
 
   /**
    * @frequency 🔥 ☆☆☆☆ (1%)
-   * @example "(Binary data 5146 bytes, use -b option to extract)"
+   * @example "(Binary data 4798 bytes, use -b option to extract)"
    */
   "EXIF:OtherImage"?: BinaryField | string;
 
@@ -3115,7 +3115,7 @@ export interface EXIFGroupedTags {
 
   /**
    * @frequency 🔥 ☆☆☆☆ (1%)
-   * @example "(Binary data 497489 bytes, use -b option to extract)"
+   * @example "(Binary data 621129 bytes, use -b option to extract)"
    * @remarks Embedded preview image data extracted from the file.
    * CRITICAL: Writable for updating existing embedded images, but cannot create or delete previews.
    * Can only modify previews that already exist in the file.
@@ -3702,7 +3702,7 @@ export interface ExifToolGroupedTags {
 
   /**
    * @frequency 🔥 ★★★★ (100%)
-   * @example "13.64"
+   * @example "13.65"
    */
   "ExifTool:ExifToolVersion"?: string;
 
@@ -3784,7 +3784,7 @@ export interface FileGroupedTags {
 
   /**
    * @frequency 🔥 ★★★★ (100%)
-   * @example "2026:11:16 19:12:32Z"
+   * @example "2026:12:05 21:42:51Z"
    * @remarks File system access date/time. Not stored metadata - file system property.
    * Writable on some systems. Changes when file is read.
    * @see https://exiftool.org/TagNames/File.html
@@ -3802,7 +3802,7 @@ export interface FileGroupedTags {
 
   /**
    * @frequency 🔥 ★★★★ (100%)
-   * @example "2026:11:15 02:02:41Z"
+   * @example "2026:12:05 21:13:58Z"
    * @remarks File system inode change date/time (Unix/Linux). Not stored metadata - file system property.
    * Changes when file metadata (permissions, ownership) or content changes. Not available on Windows.
    * @see https://exiftool.org/TagNames/File.html
@@ -3940,7 +3940,7 @@ export interface FileGroupedTags {
 
   /**
    * @frequency 🔥 ☆☆☆☆ (2%)
-   * @example "(Binary data 315546 bytes, use -b option to extract)"
+   * @example "(Binary data 67596 bytes, use -b option to extract)"
    * @remarks Embedded preview image data extracted from the file.
    * CRITICAL: Writable for updating existing embedded images, but cannot create or delete previews.
    * Can only modify previews that already exist in the file.
@@ -3963,7 +3963,7 @@ export interface FileGroupedTags {
 export interface FlashPixGroupedTags {
   /**
    * @frequency 🧊 ☆☆☆☆ (0%)
-   * @example "(Binary data 20796 bytes, use -b option to extract)"
+   * @example "(Binary data 18 bytes, use -b option to extract)"
    */
   "FlashPix:AudioStream"?: BinaryField | string;
 
@@ -4017,7 +4017,7 @@ export interface FlashPixGroupedTags {
 
   /**
    * @frequency 🔥 ★☆☆☆ (5%)
-   * @example "(Binary data 57741 bytes, use -b option to extract)"
+   * @example "(Binary data 46145 bytes, use -b option to extract)"
    * @remarks Embedded preview image data extracted from the file.
    * CRITICAL: Writable for updating existing embedded images, but cannot create or delete previews.
    * Can only modify previews that already exist in the file.
@@ -4039,7 +4039,7 @@ export interface FlashPixGroupedTags {
 
   /**
    * @frequency 🔥 ☆☆☆☆ (1%)
-   * @example "(Binary data 57881 bytes, use -b option to extract)"
+   * @example "(Binary data 46285 bytes, use -b option to extract)"
    */
   "FlashPix:ScreenNail"?: BinaryField | string;
 
@@ -6310,6 +6310,12 @@ export interface MakerNotesGroupedTags {
   "MakerNotes:CenterWeightedAreaSize"?: string;
 
   /**
+   * @frequency 🧊 ☆☆☆☆ (0%)
+   * @example "RGGB"
+   */
+  "MakerNotes:CFALayout"?: string;
+
+  /**
    * @frequency 🔥 ☆☆☆☆ (0%)
    * @example "9 fps"
    */
@@ -6404,6 +6410,12 @@ export interface MakerNotesGroupedTags {
    * @example 0
    */
   "MakerNotes:CmdDialsReverseRotExposureComp"?: number;
+
+  /**
+   * @frequency 🧊 ☆☆☆☆ (0%)
+   * @example "0100"
+   */
+  "MakerNotes:CMP1Version"?: string;
 
   /**
    * @frequency 🧊 ☆☆☆☆ (0%)
@@ -7315,7 +7327,7 @@ export interface MakerNotesGroupedTags {
 
   /**
    * @frequency 🔥 ★☆☆☆ (10%)
-   * @example "(Binary data 280 bytes, use -b option to extract)"
+   * @example "(Binary data 114 bytes, use -b option to extract)"
    */
   "MakerNotes:DataDump"?: BinaryField | string;
 
@@ -7741,6 +7753,12 @@ export interface MakerNotesGroupedTags {
    * @example 1
    */
   "MakerNotes:Emissivity"?: number;
+
+  /**
+   * @frequency 🧊 ☆☆☆☆ (0%)
+   * @example "Raw/craw"
+   */
+  "MakerNotes:EncodingType"?: string;
 
   /**
    * @frequency 🔥 ☆☆☆☆ (0%)
@@ -9813,6 +9831,12 @@ export interface MakerNotesGroupedTags {
    * @example 9927271
    */
   "MakerNotes:ImageDataSize"?: number;
+
+  /**
+   * @frequency 🧊 ☆☆☆☆ (0%)
+   * @example "8480x5650"
+   */
+  "MakerNotes:ImageDimensions"?: string;
 
   /**
    * @frequency 🔥 ☆☆☆☆ (1%)
@@ -11942,6 +11966,12 @@ export interface MakerNotesGroupedTags {
    * @example 65535
    */
   "MakerNotes:NumFacePositions"?: number;
+
+  /**
+   * @frequency 🧊 ☆☆☆☆ (0%)
+   * @example 4
+   */
+  "MakerNotes:NumPlanes"?: number;
 
   /**
    * @frequency 🧊 ☆☆☆☆ (0%)
@@ -14400,6 +14430,12 @@ export interface MakerNotesGroupedTags {
   "MakerNotes:StoreByOrientation"?: string;
 
   /**
+   * @frequency 🧊 ☆☆☆☆ (0%)
+   * @example 14
+   */
+  "MakerNotes:StoredBitDepth"?: number;
+
+  /**
    * @frequency 🔥 ☆☆☆☆ (0%)
    * @example "10 Frames"
    */
@@ -14659,6 +14695,18 @@ export interface MakerNotesGroupedTags {
   "MakerNotes:TiffMeteringImageWidth"?: number;
 
   /**
+   * @frequency 🧊 ☆☆☆☆ (0%)
+   * @example 1536
+   */
+  "MakerNotes:TileHeight"?: number;
+
+  /**
+   * @frequency 🧊 ☆☆☆☆ (0%)
+   * @example 2304
+   */
+  "MakerNotes:TileWidth"?: number;
+
+  /**
    * @frequency 🔥 ☆☆☆☆ (2%)
    * @example "23:50:41"
    */
@@ -14765,7 +14813,7 @@ export interface MakerNotesGroupedTags {
 
   /**
    * @frequency 🔥 ☆☆☆☆ (0%)
-   * @example "(Binary data 1679 bytes, use -b option to extract)"
+   * @example "(Binary data 1505 bytes, use -b option to extract)"
    */
   "MakerNotes:ToneCurveTable"?: BinaryField | string;
 
@@ -14873,7 +14921,7 @@ export interface MakerNotesGroupedTags {
 
   /**
    * @frequency 🔥 ☆☆☆☆ (0%)
-   * @example "(Binary data 3043 bytes, use -b option to extract)"
+   * @example "(Binary data 9191 bytes, use -b option to extract)"
    */
   "MakerNotes:UnusedLoggingMetadata"?: BinaryField | string;
 
@@ -15148,6 +15196,12 @@ export interface MakerNotesGroupedTags {
   "MakerNotes:WatercolorFilter"?: string;
 
   /**
+   * @frequency 🧊 ☆☆☆☆ (0%)
+   * @example 0
+   */
+  "MakerNotes:WaveletLevels"?: number;
+
+  /**
    * @frequency 🔥 ☆☆☆☆ (0%)
    * @example 735
    */
@@ -15345,7 +15399,7 @@ export interface MakerNotesGroupedTags {
 
   /**
    * @frequency 🔥 ☆☆☆☆ (0%)
-   * @example "(Binary data 2217 bytes, use -b option to extract)"
+   * @example "(Binary data 2201 bytes, use -b option to extract)"
    */
   "MakerNotes:WhiteBalanceTable"?: BinaryField | string;
 
@@ -15715,7 +15769,7 @@ export interface MPFGroupedTags {
 
   /**
    * @frequency 🔥 ★★☆☆ (10%)
-   * @example "(Binary data 827774 bytes, use -b option to extract)"
+   * @example "(Binary data 473516 bytes, use -b option to extract)"
    * @remarks Embedded preview image data extracted from the file.
    * CRITICAL: Writable for updating existing embedded images, but cannot create or delete previews.
    * Can only modify previews that already exist in the file.
@@ -18158,7 +18212,7 @@ export interface XMPGroupedTags {
 
   /**
    * @frequency 🔥 ☆☆☆☆ (0%)
-   * @example "(Binary data 31092 bytes, use -b option to extract)"
+   * @example "(Binary data 66140 bytes, use -b option to extract)"
    */
   "XMP:HDRPMakerNote"?: BinaryField | string;
 
@@ -19729,7 +19783,7 @@ export interface XMPGroupedTags {
  * values, except that a curated RequiredTags type applies in every group,
  * so `XMP:ISO` is `number | number[]` while `EXIF:ISO` is `number`.
  *
- * Autogenerated by "npm run mktags" by ExifTool 13.64 on Mon Nov 16 2026.
+ * Autogenerated by "npm run mktags" by ExifTool 13.65 on Sat Dec 05 2026.
  */
 export interface GeneratedGroupedTags
   extends

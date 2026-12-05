@@ -40,7 +40,7 @@ export interface ExifToolTags {
   /**
    * @frequency 🔥 ★★★★ (100%)
    * @groups ExifTool
-   * @example "13.64"
+   * @example "13.65"
    */
   ExifToolVersion?: string;
   /**
@@ -138,7 +138,7 @@ export interface FileTags {
   /**
    * @frequency 🔥 ★★★★ (100%)
    * @groups File
-   * @example "2026:11:16 19:12:32Z"
+   * @example "2026:12:05 21:42:51Z"
    * @remarks File system access date/time. Not stored metadata - file system property.
    * Writable on some systems. Changes when file is read.
    * @see https://exiftool.org/TagNames/File.html
@@ -156,7 +156,7 @@ export interface FileTags {
   /**
    * @frequency 🔥 ★★★★ (100%)
    * @groups File
-   * @example "2026:11:15 02:02:41Z"
+   * @example "2026:12:05 21:13:58Z"
    * @remarks File system inode change date/time (Unix/Linux). Not stored metadata - file system property.
    * Changes when file metadata (permissions, ownership) or content changes. Not available on Windows.
    * @see https://exiftool.org/TagNames/File.html
@@ -1167,7 +1167,7 @@ export interface EXIFTags {
   CameraSerialNumber?: string;
   /**
    * @frequency 🧊 ☆☆☆☆ (0%)
-   * @groups EXIF
+   * @groups EXIF, MakerNotes
    * @example "Rectangular"
    */
   CFALayout?: string;
@@ -1351,7 +1351,7 @@ export interface EXIFTags {
   /**
    * @frequency 🔥 ☆☆☆☆ (2%)
    * @groups EXIF
-   * @example "(Binary data 0 bytes, use -b option to extract)"
+   * @example "(Binary data 4 bytes, use -b option to extract)"
    */
   DeviceSettingDescription?: BinaryField | string;
   /**
@@ -1854,7 +1854,7 @@ export interface EXIFTags {
   /**
    * @frequency 🔥 ☆☆☆☆ (1%)
    * @groups EXIF, QuickTime
-   * @example "(Binary data 453632 bytes, use -b option to extract)"
+   * @example "(Binary data 571392 bytes, use -b option to extract)"
    * @remarks Embedded JPEG preview extracted from RAW files. Binary data type.
    * Access via BinaryField to get raw bytes or base64 encoding.
    * @see https://exiftool.org/TagNames/EXIF.html
@@ -1929,7 +1929,7 @@ export interface EXIFTags {
   /**
    * @frequency 🧊 ☆☆☆☆ (0%)
    * @groups EXIF
-   * @example "(Binary data 5438 bytes, use -b option to extract)"
+   * @example "(Binary data 22629 bytes, use -b option to extract)"
    */
   LinearizationTable?: BinaryField | string;
   /**
@@ -2089,7 +2089,7 @@ export interface EXIFTags {
   /**
    * @frequency 🔥 ☆☆☆☆ (1%)
    * @groups EXIF
-   * @example "(Binary data 5146 bytes, use -b option to extract)"
+   * @example "(Binary data 4798 bytes, use -b option to extract)"
    */
   OtherImage?: BinaryField | string;
   /**
@@ -2585,8 +2585,8 @@ export interface EXIFTags {
    */
   TileOffsets?: BinaryField | string;
   /**
-   * @frequency 🔥 ☆☆☆☆ (0%)
-   * @groups EXIF
+   * @frequency 🔥 ☆☆☆☆ (1%)
+   * @groups EXIF, MakerNotes
    * @example 6080
    */
   TileWidth?: number;
@@ -5146,6 +5146,12 @@ export interface MakerNotesTags {
    */
   CenterWeightedAreaSize?: string;
   /**
+   * @frequency 🧊 ☆☆☆☆ (0%)
+   * @groups EXIF, MakerNotes
+   * @example "Rectangular"
+   */
+  CFALayout?: string;
+  /**
    * @frequency 🔥 ☆☆☆☆ (0%)
    * @groups MakerNotes
    * @example "9 fps"
@@ -5241,6 +5247,12 @@ export interface MakerNotesTags {
    * @example 0
    */
   CmdDialsReverseRotExposureComp?: number;
+  /**
+   * @frequency 🧊 ☆☆☆☆ (0%)
+   * @groups MakerNotes
+   * @example "0100"
+   */
+  CMP1Version?: string;
   /**
    * @frequency 🧊 ☆☆☆☆ (0%)
    * @groups MakerNotes
@@ -6152,7 +6164,7 @@ export interface MakerNotesTags {
   /**
    * @frequency 🔥 ★☆☆☆ (10%)
    * @groups MakerNotes
-   * @example "(Binary data 280 bytes, use -b option to extract)"
+   * @example "(Binary data 114 bytes, use -b option to extract)"
    */
   DataDump?: BinaryField | string;
   /**
@@ -6578,6 +6590,12 @@ export interface MakerNotesTags {
    * @example 1
    */
   Emissivity?: number;
+  /**
+   * @frequency 🧊 ☆☆☆☆ (0%)
+   * @groups MakerNotes
+   * @example "Raw/craw"
+   */
+  EncodingType?: string;
   /**
    * @frequency 🔥 ☆☆☆☆ (0%)
    * @groups MakerNotes
@@ -8650,6 +8668,12 @@ export interface MakerNotesTags {
    * @example 9927271
    */
   ImageDataSize?: number;
+  /**
+   * @frequency 🧊 ☆☆☆☆ (0%)
+   * @groups MakerNotes
+   * @example "8480x5650"
+   */
+  ImageDimensions?: string;
   /**
    * @frequency 🔥 ☆☆☆☆ (1%)
    * @groups MakerNotes
@@ -10779,6 +10803,12 @@ export interface MakerNotesTags {
    * @example 65535
    */
   NumFacePositions?: number;
+  /**
+   * @frequency 🧊 ☆☆☆☆ (0%)
+   * @groups MakerNotes
+   * @example 4
+   */
+  NumPlanes?: number;
   /**
    * @frequency 🧊 ☆☆☆☆ (1%)
    * @groups APP, MakerNotes
@@ -13236,6 +13266,12 @@ export interface MakerNotesTags {
    */
   StoreByOrientation?: string;
   /**
+   * @frequency 🧊 ☆☆☆☆ (0%)
+   * @groups MakerNotes
+   * @example 14
+   */
+  StoredBitDepth?: number;
+  /**
    * @frequency 🔥 ☆☆☆☆ (0%)
    * @groups MakerNotes
    * @example "10 Frames"
@@ -13495,6 +13531,18 @@ export interface MakerNotesTags {
    */
   TiffMeteringImageWidth?: number;
   /**
+   * @frequency 🧊 ☆☆☆☆ (0%)
+   * @groups MakerNotes
+   * @example 1536
+   */
+  TileHeight?: number;
+  /**
+   * @frequency 🔥 ☆☆☆☆ (1%)
+   * @groups EXIF, MakerNotes
+   * @example 6080
+   */
+  TileWidth?: number;
+  /**
    * @frequency 🔥 ☆☆☆☆ (2%)
    * @groups MakerNotes
    * @example "23:50:41"
@@ -13602,7 +13650,7 @@ export interface MakerNotesTags {
   /**
    * @frequency 🔥 ☆☆☆☆ (0%)
    * @groups MakerNotes
-   * @example "(Binary data 1679 bytes, use -b option to extract)"
+   * @example "(Binary data 1505 bytes, use -b option to extract)"
    */
   ToneCurveTable?: BinaryField | string;
   /**
@@ -13710,7 +13758,7 @@ export interface MakerNotesTags {
   /**
    * @frequency 🔥 ☆☆☆☆ (0%)
    * @groups MakerNotes
-   * @example "(Binary data 3043 bytes, use -b option to extract)"
+   * @example "(Binary data 9191 bytes, use -b option to extract)"
    */
   UnusedLoggingMetadata?: BinaryField | string;
   /**
@@ -13984,6 +14032,12 @@ export interface MakerNotesTags {
    */
   WatercolorFilter?: string;
   /**
+   * @frequency 🧊 ☆☆☆☆ (0%)
+   * @groups MakerNotes
+   * @example 0
+   */
+  WaveletLevels?: number;
+  /**
    * @frequency 🔥 ☆☆☆☆ (0%)
    * @groups MakerNotes
    * @example 735
@@ -14182,7 +14236,7 @@ export interface MakerNotesTags {
   /**
    * @frequency 🔥 ☆☆☆☆ (0%)
    * @groups MakerNotes
-   * @example "(Binary data 2217 bytes, use -b option to extract)"
+   * @example "(Binary data 2201 bytes, use -b option to extract)"
    */
   WhiteBalanceTable?: BinaryField | string;
   /**
@@ -14692,6 +14746,7 @@ export const MakerNotesTagsNames = strEnum(
   "CenterAFArea",
   "CenterFocusPoint",
   "CenterWeightedAreaSize",
+  "CFALayout",
   "CHModeShootingSpeed",
   "ChromaticAberrationCorr",
   "ChromaticAberrationCorrection",
@@ -14708,6 +14763,7 @@ export const MakerNotesTagsNames = strEnum(
   "CmdDialsMenuAndPlayback",
   "CmdDialsReverseRotation",
   "CmdDialsReverseRotExposureComp",
+  "CMP1Version",
   "ColorAdjustment",
   "ColorAdjustmentMode",
   "ColorBalanceBlue",
@@ -14928,6 +14984,7 @@ export const MakerNotesTagsNames = strEnum(
   "EffectiveMaxAperture",
   "ElectronicFrontCurtainShutter",
   "Emissivity",
+  "EncodingType",
   "EnergySavingMode",
   "Enhancement",
   "Enhancer",
@@ -15268,6 +15325,7 @@ export const MakerNotesTagsNames = strEnum(
   "ImageCount",
   "ImageData",
   "ImageDataSize",
+  "ImageDimensions",
   "ImageEditCount",
   "ImageEditing",
   "ImageEffects",
@@ -15617,6 +15675,7 @@ export const MakerNotesTagsNames = strEnum(
   "NumCAFPoints",
   "NumFaceElements",
   "NumFacePositions",
+  "NumPlanes",
   "ObjectDistance",
   "OISMode",
   "OKButton",
@@ -16023,6 +16082,7 @@ export const MakerNotesTagsNames = strEnum(
   "StopsAboveBaseISO",
   "StorageMethod",
   "StoreByOrientation",
+  "StoredBitDepth",
   "SubDialFrameAdvance",
   "SubjectDetectArea",
   "SubjectDetectDetail",
@@ -16065,6 +16125,8 @@ export const MakerNotesTagsNames = strEnum(
   "TiffMeteringImage",
   "TiffMeteringImageHeight",
   "TiffMeteringImageWidth",
+  "TileHeight",
+  "TileWidth",
   "Time",
   "TimeCreated",
   "TimeLapseShotNumber",
@@ -16146,6 +16208,7 @@ export const MakerNotesTagsNames = strEnum(
   "VRType",
   "WakeFileNumber",
   "WatercolorFilter",
+  "WaveletLevels",
   "WBBlue",
   "WBBlueLevel",
   "WBBracketingSteps",
@@ -17415,7 +17478,7 @@ export interface XMPTags {
   /**
    * @frequency 🔥 ☆☆☆☆ (0%)
    * @groups XMP
-   * @example "(Binary data 31092 bytes, use -b option to extract)"
+   * @example "(Binary data 66140 bytes, use -b option to extract)"
    */
   HDRPMakerNote?: BinaryField | string;
   /**
@@ -19730,7 +19793,7 @@ export interface APPTags {
   /**
    * @frequency 🧊 ☆☆☆☆ (0%)
    * @groups APP
-   * @example "(Binary data 275008 bytes, use -b option to extract)"
+   * @example "(Binary data 1011393 bytes, use -b option to extract)"
    */
   EmbeddedImage?: BinaryField | string;
   /**
@@ -20898,7 +20961,7 @@ export interface FlashPixTags {
   /**
    * @frequency 🧊 ☆☆☆☆ (0%)
    * @groups FlashPix
-   * @example "(Binary data 20796 bytes, use -b option to extract)"
+   * @example "(Binary data 18 bytes, use -b option to extract)"
    */
   AudioStream?: BinaryField | string;
   /**
@@ -20974,7 +21037,7 @@ export interface FlashPixTags {
   /**
    * @frequency 🔥 ☆☆☆☆ (1%)
    * @groups FlashPix
-   * @example "(Binary data 57881 bytes, use -b option to extract)"
+   * @example "(Binary data 46285 bytes, use -b option to extract)"
    */
   ScreenNail?: BinaryField | string;
   /**
@@ -22035,7 +22098,7 @@ export interface QuickTimeTags {
   /**
    * @frequency 🔥 ☆☆☆☆ (1%)
    * @groups EXIF, QuickTime
-   * @example "(Binary data 453632 bytes, use -b option to extract)"
+   * @example "(Binary data 571392 bytes, use -b option to extract)"
    * @remarks Embedded JPEG preview extracted from RAW files. Binary data type.
    * Access via BinaryField to get raw bytes or base64 encoding.
    * @see https://exiftool.org/TagNames/EXIF.html
@@ -22905,8 +22968,8 @@ declare const _RIFFTag: Expect<Equal<RIFFTag, keyof RIFFTags>>;
  * - @groups: comma-separated list of metadata groups where this tag appears (e.g., "EXIF, MakerNotes")
  * - @example: representative value for the tag
  *
- * Autogenerated by "npm run mktags" by ExifTool 13.64 on Mon Nov 16 2026.
- * 3040 unique tags were found in 10528 photo and video files.
+ * Autogenerated by "npm run mktags" by ExifTool 13.65 on Sat Dec 05 2026.
+ * 3047 unique tags were found in 10528 photo and video files.
  *
  * @see https://exiftool.org/TagNames/
  */

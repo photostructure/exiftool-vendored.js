@@ -2975,9 +2975,9 @@
     "typed": true
   },
   "CFALayout": {
-    "frequency": 0.002,
+    "frequency": 0.003,
     "mainstream": false,
-    "groups": ["EXIF"],
+    "groups": ["EXIF", "MakerNotes"],
     "type": "string",
     "typed": true
   },
@@ -3029,6 +3029,13 @@
     "groups": ["MakerNotes"],
     "type": "string",
     "typed": false
+  },
+  "CMP1Version": {
+    "frequency": 0.002,
+    "mainstream": false,
+    "groups": ["MakerNotes"],
+    "type": "string",
+    "typed": true
   },
   "CMSaturation": {
     "frequency": 0.00009,
@@ -6408,6 +6415,13 @@
     "frequency": 1,
     "mainstream": true,
     "groups": ["File"],
+    "type": "string",
+    "typed": true
+  },
+  "EncodingType": {
+    "frequency": 0.002,
+    "mainstream": false,
+    "groups": ["MakerNotes"],
     "type": "string",
     "typed": true
   },
@@ -10457,6 +10471,13 @@
     "type": "string",
     "typed": true
   },
+  "ImageDimensions": {
+    "frequency": 0.002,
+    "mainstream": false,
+    "groups": ["MakerNotes"],
+    "type": "string",
+    "typed": true
+  },
   "ImageEditCount": {
     "frequency": 0.01,
     "mainstream": true,
@@ -14001,6 +14022,13 @@
     "mainstream": true,
     "groups": ["File"],
     "type": "string",
+    "typed": true
+  },
+  "NumPlanes": {
+    "frequency": 0.002,
+    "mainstream": false,
+    "groups": ["MakerNotes"],
+    "type": "number",
     "typed": true
   },
   "NumSlices": {
@@ -19044,6 +19072,13 @@
     "type": "string",
     "typed": true
   },
+  "StoredBitDepth": {
+    "frequency": 0.002,
+    "mainstream": false,
+    "groups": ["MakerNotes"],
+    "type": "number",
+    "typed": true
+  },
   "StreamCount": {
     "frequency": 0.0003,
     "mainstream": true,
@@ -19639,6 +19674,13 @@
     "type": "BinaryField | string",
     "typed": true
   },
+  "TileHeight": {
+    "frequency": 0.002,
+    "mainstream": false,
+    "groups": ["MakerNotes"],
+    "type": "number",
+    "typed": true
+  },
   "TileLength": {
     "frequency": 0.003,
     "mainstream": true,
@@ -19654,9 +19696,9 @@
     "typed": true
   },
   "TileWidth": {
-    "frequency": 0.003,
+    "frequency": 0.005,
     "mainstream": true,
-    "groups": ["EXIF"],
+    "groups": ["EXIF", "MakerNotes"],
     "type": "number",
     "typed": true
   },
@@ -20806,6 +20848,13 @@
     "mainstream": false,
     "groups": ["XMP"],
     "type": "number[]",
+    "typed": true
+  },
+  "WaveletLevels": {
+    "frequency": 0.002,
+    "mainstream": false,
+    "groups": ["MakerNotes"],
+    "type": "number",
     "typed": true
   },
   "WebStatement": {
