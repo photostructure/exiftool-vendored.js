@@ -30,7 +30,9 @@ Providing the flexibility to reversion the API or UPDATE version slots as featur
 - 🐞 Backwards-compatible bug fixes
 - 📦 Minor packaging changes
 
-## [Unreleased]
+## [Unreleased(minor)]
+
+- 🌱 Upgraded ExifTool to version [13.69](https://exiftool.org/history.html#v13.69).
 
 ## [39.5.0] - 2026-12-05
 
