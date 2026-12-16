@@ -82,7 +82,7 @@
     "@types/globule": "^1.1.10",
     "@types/he": "^1.2.3",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/progress": "^2.0.7",
     "@types/source-map-support": "^0.5.10",
     "@types/tmp": "^0.2.6",
@@ -94,12 +94,12 @@
     "eslint": "^10.10.0",
     "eslint-plugin-chai-friendly": "^1.2.1",
     "eslint-plugin-mocha": "^12.0.2",
-    "eslint-plugin-n": "^18.5.0",
+    "eslint-plugin-n": "^18.6.0",
     "eslint-plugin-redos": "^4.6.2",
     "eslint-plugin-regexp": "^3.3.3",
     "extract-zip": "^2.0.1",
     "geo-tz": "^8.1.11",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "globule": "^1.3.4",
     "mocha": "^11.7.5",
     "npm-check-updates": "^23.1.1",
@@ -114,8 +114,8 @@
     "ts-node": "^10.9.2",
     "typedoc": "^0.28.20",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.73.0",
-    "xpath": "^0.0.36"
+    "typescript-eslint": "^8.74.0",
+    "xpath": "^0.1.0"
   },
   "dependencies-note": "@types/luxon is a proper dependency, not devDependency, as our exported TypeScript typings reference luxon types. See <https://github.com/photostructure/exiftool-vendored.js/pull/108>",
   "dependencies": {
@@ -126,7 +126,7 @@
     "luxon": "^3.7.2"
   },
   "optionalDependencies": {
-    "exiftool-vendored.exe": "13.65.0",
-    "exiftool-vendored.pl": "13.65.0"
+    "exiftool-vendored.exe": "13.69.0",
+    "exiftool-vendored.pl": "13.69.0"
   }
 }
